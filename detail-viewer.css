@@ -1,0 +1,30 @@
+.thumb-actions .detail-button{background:#2563eb;box-shadow:0 3px 10px rgba(37,99,235,.3)}
+.thumb-actions .detail-button:hover{background:#1d4ed8}
+.sync-dialog{position:fixed;inset:0;z-index:120;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(8,13,20,.68)}
+.sync-dialog.open{display:flex}
+.sync-panel{width:min(1880px,100%);height:min(930px,100%);display:flex;flex-direction:column;overflow:hidden;border:1px solid #d8e0ea;border-radius:8px;background:#fff;color:#172026;box-shadow:0 26px 80px rgba(0,0,0,.3)}
+.sync-header{min-height:58px;display:flex;align-items:center;gap:10px;padding:0 12px 0 18px;background:#fff;border-bottom:1px solid #e8edf3}
+.sync-title{min-width:0;margin-right:auto;overflow:hidden;color:#172026;font-size:14px;white-space:nowrap;text-overflow:ellipsis}
+.sync-controls{display:flex;align-items:center;gap:5px}
+.sync-header button{min-width:36px;height:36px;padding:0 9px;border:1px solid #d8e0ea;border-radius:7px;color:#29333d;background:#fff;font-weight:800}
+.sync-header button:hover:not(:disabled){border-color:#8fb4ff;background:#eff6ff;color:#1d4ed8}
+.sync-header button:disabled{opacity:.36;cursor:default}
+.sync-close{font-size:22px;line-height:1}
+.sync-readout{min-width:50px;color:#65717d;font-size:11px;font-weight:800;text-align:center}
+.sync-grid{flex:1;min-height:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:#d8e0ea}
+.sync-column{min-width:0;min-height:0;margin:0;display:flex;flex-direction:column;background:#f4f6f8}
+.sync-column figcaption{flex:0 0 46px;display:grid;place-items:center;padding:0 6px;border-bottom:1px solid #e8edf3;background:#f8fafc;color:#172026;font-size:13px;font-weight:900;text-align:center}
+.sync-viewport{position:relative;flex:1;min-height:0;overflow:hidden;background:#eef1f4;cursor:grab;touch-action:none;user-select:none}
+.sync-viewport.dragging{cursor:grabbing}
+.sync-viewport.loading-full::after{content:"原尺寸加载中";position:absolute;left:50%;top:10px;padding:4px 7px;color:#fff;background:rgba(15,23,42,.72);border-radius:5px;font-size:11px;font-weight:800;transform:translateX(-50%);pointer-events:none}
+.sync-viewport img{position:absolute;left:50%;top:50%;display:block;max-width:none;object-fit:contain;transform-origin:center;translate:-50% -50%;pointer-events:none;user-select:none}
+.sync-header button:focus-visible,.sync-viewport:focus-visible{outline:2px solid #8fb4ff;outline-offset:-2px}
+@media(max-width:900px){.sync-dialog{padding:6px}.sync-header{flex-wrap:wrap;gap:4px;padding:6px 8px}.sync-title{width:100%}.sync-controls{gap:3px}.sync-header button{min-width:30px;height:30px;padding:0 5px}.sync-grid{min-width:1100px}.sync-panel{overflow-x:auto}.sync-column figcaption{font-size:11px}}
+
+.sync-grid{min-width:0}.sync-panel{width:100%;height:100%}.sync-header::after{content:"滚轮缩放 · 拖动任一图片同步定位";font-size:11px;color:#65717d}.sync-dialog{padding:10px}.sync-column figcaption{font-weight:500}@media(max-width:650px){.sync-grid{min-width:750px}.sync-header::after{display:none}}
+
+.sync-header::after{display:none!important}.sync-title{flex:0 0 auto;margin-right:0}.sync-instruction{flex:1;min-width:0;color:#65758a;font-size:12px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;padding:0 10px}.sync-header .sync-export{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;font-size:12px;font-weight:500;padding:0 11px}.sync-export svg{display:block;flex-shrink:0}.sync-header{gap:8px}.sync-header .sync-close{flex-shrink:0}
+@media(max-width:1000px){.sync-instruction{flex-basis:30%;font-size:11px}.sync-header .sync-export{font-size:11px;padding:0 7px}.sync-title{width:auto}}
+.sync-title{font-size:18px;font-weight:650}.sync-instruction{font-size:15px;color:#465b73}.sync-header button,.sync-header .sync-export{border:0;background:transparent;box-shadow:none;font-weight:500}.sync-header button:hover:not(:disabled){background:#edf3fa;border:0;color:#285c98}.sync-controls{gap:3px}.sync-readout{font-size:12px;font-weight:500}.sync-header .sync-close{font-size:24px}@media(max-width:1000px){.sync-title{font-size:16px}.sync-instruction{font-size:14px}}
+.thumb-actions button,.thumb-actions .detail-button{background:rgba(29,43,59,.80);box-shadow:none}.thumb-actions button:hover,.thumb-actions .detail-button:hover{background:rgba(29,43,59,.95);box-shadow:none}
+.sync-column:not(:first-child) figcaption{background:var(--result-header-background)}
